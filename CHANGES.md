@@ -16,3 +16,8 @@ Base revision: 3f4847d in https://github.com/Hextris/hextris.
 These changes are provided under GPL-3.0-or-later; retained third-party components
 continue under their respective licenses. Copyright and license notices are not
 removed by this modification notice.
+
+## 2026-12-02
+
+- Shortened the license page to project licensing, copyright, modification notice
+  and source/license links. Full license and original notices remain unchanged.
