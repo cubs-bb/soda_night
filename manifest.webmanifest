@@ -1,0 +1,19 @@
+{
+  "name": "Soda Night",
+  "short_name": "Soda Night",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#062e23",
+  "theme_color": "#062e23",
+  "description": "A candy-inspired hexagon puzzle game.",
+  "icons": [
+    {
+      "src": "images/soda-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

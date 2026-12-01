@@ -1,0 +1,54 @@
+<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"><title>Soda Night · Hextris</title><meta name="description" content="A colorful, candy-inspired hexagon puzzle game. Rotate, match, and keep your streak going."><link rel="icon" href="images/soda-icon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style/style.css"><link rel="stylesheet" href="style/gummy.css?v=release1">
+<script src="vendor/js.cookie.js?v=release1"></script>
+<script src="vendor/jsonfn.min.js?v=release1"></script>
+<script src="vendor/keypress.min.js?v=release1"></script>
+<script src="vendor/jquery.js?v=release1"></script>
+<script src="js/save-state.js?v=release1"></script>
+<script src="js/view.js?v=release1"></script>
+<script src="js/wavegen.js?v=release1"></script>
+<script src="js/math.js?v=release1"></script>
+<script src="js/Block.js?v=release1"></script>
+<script src="js/Hex.js?v=release1"></script>
+<script src="js/Text.js?v=release1"></script>
+<script src="js/comboTimer.js?v=release1"></script>
+<script src="js/checking.js?v=release1"></script>
+<script src="js/update.js?v=release1"></script>
+<script src="js/render.js?v=release1"></script>
+<script src="js/input.js?v=release1"></script>
+<script src="js/main.js?v=release1"></script>
+<script src="js/initialization.js?v=release1"></script>
+<script src="js/gummy.js?v=release1"></script>
+</head><body>
+<header class="candy-brand"><b>SODA</b><strong>NIGHT</strong><small>HEXTRIS · MATCHA BERRY</small></header>
+<div class="candy-score" aria-label="Score"><span>✦</span> <output id="gummyScore">00000</output></div>
+<div class="candy-hint"><span id="controlHint">← → Rotate &nbsp;·&nbsp; Space: Pause</span><span class="rule-hint">Connect 3 or more blocks of the same color to clear them.<br>Keep the stack inside the hexagon!</span></div>
+		<canvas id="canvas"></canvas>
+		<div id="overlay" class="faded overlay"></div>
+		<div id='startBtn' ></div>
+		<div id="helpScreen" class='unselectable'>
+			<div id='inst_main_body'></div>
+		</div>
+		<img id="openSideBar" class='helpText' src="./images/btn_help.svg"/>
+		<div class="faded overlay"></div>
+		<img id="pauseBtn" src="./images/gummy-pause.svg"/>
+		<img id='restartBtn' src="./images/gummy-restart.svg"/>
+		<div id='HIGHSCORE'>HIGH SCORE</div>
+
+		<div id='highScoreInGameText'>
+			<div id='highScoreInGameTextHeader'>HIGH SCORE</div><div id='currentHighScore'>10292</div>
+		</div>
+		<div id="gameoverscreen">
+			<div id='container' role="dialog" aria-modal="true" aria-labelledby="gameOverBox" aria-describedby="retryMessage">
+				<div id='gameOverBox' class='GOTitle'>Nice run!</div>
+<p id="retryMessage">You’ve got this. Ready for another round?</p>
+<div class="round-label">YOUR SCORE</div>
+				<div id='cScore'>1843</div>
+				<button id="gummyRetry" type="button">Play Again <span aria-hidden="true">↻</span></button>
+<div id='highScoresTitle' class='GOTitle'>HIGH SCORES</div>
+				<div class='score'><span class='scoreNum'>1.</span> <div id="1place" style="display:inline;">0</div></div>
+				<div class='score'><span class='scoreNum'>2.</span> <div id="2place" style="display:inline;">0</div></div>
+				<div class='score'><span class='scoreNum'>3.</span> <div id="3place" style="display:inline;">0</div></div>
+			</div>
+			<div id="bottomContainer"><div id="buttonCont"></div></div></div>
+<footer class="legal-footer"><a href="https://github.com/cubs-bb/soda_night" target="_blank" rel="noopener">View Source Code</a><span aria-hidden="true">·</span><a href="license.html" target="_blank" rel="noopener">License</a></footer>
+</body></html>
