@@ -3,6 +3,8 @@ $(document).ready(function() {
 	initialize();
 });
 function initialize(a) {
+	// A page load starts a fresh round; keep the separate high-score history.
+	clearSaveState();
 	window.rush = 1;
 	window.lastTime = Date.now();
 	window.iframHasLoaded = false;

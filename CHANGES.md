@@ -21,3 +21,8 @@ removed by this modification notice.
 
 - Shortened the license page to project licensing, copyright, modification notice
   and source/license links. Full license and original notices remain unchanged.
+
+## 2026-12-03
+
+- Start a fresh round on page load instead of restoring the previous board and
+  score. Preserve high-score history and the Enter/tap start prompt.

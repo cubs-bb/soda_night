@@ -41,7 +41,8 @@ merchantability or fitness for a particular purpose, to the extent permitted by 
 
 ## Data and network behavior
 
-Scores and saved games remain in browser local storage; a first-visit cookie is
+High scores remain in browser local storage. Refreshing clears the current round
+and returns to the start screen with an empty board and zero score. A first-visit cookie is
 used locally. No ads, analytics, remote score submission, remote fonts, or remote
 script loaders are included. Footer links navigate to the source repository or
 local license page. Do not commit credentials or player data.
