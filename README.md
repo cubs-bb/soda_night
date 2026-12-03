@@ -1,18 +1,8 @@
 # Soda Night
 
-A browser puzzle game based on Hextris, with a matcha-and-berry gummy theme.
+Matcha Berry Hextris!
 
 **Play online:** https://sodanight.chubbybunny.site/
-
-## Run locally
-
-Requires Python 3 and a modern browser; no build step or package installation.
-
-```sh
-python3 -m http.server 8000 --bind 127.0.0.1
-```
-
-Open http://127.0.0.1:8000/. Serve this directory as static files for hosting.
 
 ## How to play
 
@@ -20,19 +10,6 @@ Open http://127.0.0.1:8000/. Serve this directory as static files for hosting.
 - Left/right arrows (or A/D): rotate. On touch devices, tap either side.
 - Hold Down (or S) to drop faster. Space/P: pause or resume.
 - Connect at least three blocks of the same color. Keep the stack inside the hexagon.
-
-## Source and version
-
-Source: https://github.com/cubs-bb/soda_night
-
-The `soda-night-v1.0.0` tag identifies the initial prepared release. Keep the source
-for each published version accessible.
-
-## Deployment
-
-The `main` branch is published with GitHub Pages at
-https://sodanight.chubbybunny.site/. The custom domain is set in `CNAME`. Pushing to
-`main` updates the live site; there is no build step.
 
 ## License
 
